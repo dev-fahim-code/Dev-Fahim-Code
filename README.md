@@ -8,6 +8,8 @@ I build practical Windows tools that make system management, networking, and eve
 
 [![GitHub](https://img.shields.io/badge/GitHub-dev--fahim--code-181717?style=flat&logo=github)](https://github.com/dev-fahim-code)
 
+![Profile Views](https://komarev.com/ghpvc/?username=dev-fahim-code&label=Profile%20Views&color=0e75b6&style=flat)
+
 </div>
 
 ---
