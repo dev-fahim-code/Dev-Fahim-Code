@@ -56,22 +56,20 @@ I build practical Windows tools that make system management, networking, and eve
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-fahim-code&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+<a href="https://github.com/dev-fahim-code">
+  <img src="https://streak-stats.demolab.com?user=dev-fahim-code&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</a>
 
 <br />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-fahim-code&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used programming languages" />
+<a href="https://github.com/dev-fahim-code">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dev-fahim-code&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used programming languages" />
+</a>
 
 <br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=dev-fahim-code&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub profile statistics" />
-
-</div>
-
----
-
-<div align="center">
-
-*Learning, building, and improving one project at a time.*
+<a href="https://github.com/dev-fahim-code">
+  <img src="https://github-stats-extended.vercel.app/api?username=dev-fahim-code&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub profile statistics" />
+</a>
 
 </div>
