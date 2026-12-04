@@ -52,9 +52,21 @@ I build practical Windows tools that make system management, networking, and eve
 
 </div>
 
-## GitHub
+## GitHub Statistics
 
-[![GitHub profile](https://github-readme-stats.vercel.app/api?username=dev-fahim-code&show_icons=true&hide_border=true&theme=github_dark)](https://github.com/dev-fahim-code)
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-fahim-code&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+
+<br />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-fahim-code&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used programming languages" />
+
+<br />
+
+<img src="https://github-readme-stats.vercel.app/api?username=dev-fahim-code&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub profile statistics" />
+
+</div>
 
 ---
 
