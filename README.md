@@ -1,9 +1,9 @@
 
 <div align="center">
 
-# Fahim
 
-### Student · Windows Software Developer
+
+###  Windows Software Developer
 
 Building practical Windows applications, system utilities, and automation tools.
 
