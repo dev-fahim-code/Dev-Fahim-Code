@@ -1,63 +1,83 @@
-<div align="center">
-
 # Fahim
 
 **Student · Windows Software Developer**
 
-I build practical Windows applications and automation tools focused on system maintenance, network management, and troubleshooting.
+I develop Windows desktop applications and utilities for system management, networking, and troubleshooting. My work focuses on practical features, straightforward interfaces, and safe, maintainable implementations.
 
-[GitHub](https://github.com/dev-fahim-code) · [Repositories](https://github.com/dev-fahim-code?tab=repositories)
-
-</div>
+**Primary stack:** C# · .NET · WPF · PowerShell
 
 ---
 
-## About
+## Selected Projects
 
-- Developing lightweight Windows utilities and desktop applications.
-- Working primarily with **C#, .NET, WPF, PowerShell, and Batch**.
-- Interested in Windows internals, networking, diagnostics, and automation.
-- Prioritizing clear interfaces, safe operations, and maintainable code.
+### [NETFORGE](https://github.com/dev-fahim-code/NETFORGE)
+**Network management and diagnostics for Windows**
 
-## Featured Projects
+A portable desktop utility for configuring and troubleshooting Windows network connections.
 
-| Project | Description | Technologies |
+- DNS provider management, custom DNS, and resolver benchmarking
+- Ethernet and Wi-Fi adapter configuration
+- TCP and MTU settings
+- Connectivity diagnostics and network testing
+- Configuration backup and restore
+
+**Built with:** C#, WPF, .NET 10
+
+[Source code](https://github.com/dev-fahim-code/NETFORGE) · [Releases](https://github.com/dev-fahim-code/NETFORGE/releases)
+
+### [E4GO Toolkit](https://github.com/dev-fahim-code/E4GO-Toolkit)
+**System maintenance and troubleshooting for Windows**
+
+A desktop toolkit that brings common Windows maintenance and diagnostic tasks into one interface.
+
+- System information and hardware monitoring
+- Windows repair and health checks
+- Network utilities and diagnostics
+- Storage management and cleanup
+- Security and Windows Defender checks
+- Process and service management
+
+**Built with:** C#, WPF, .NET 8
+
+[Source code](https://github.com/dev-fahim-code/E4GO-Toolkit) · [Releases](https://github.com/dev-fahim-code/E4GO-Toolkit/releases)
+
+---
+
+## Other Projects
+
+| Project | Focus | Technologies |
 |---|---|---|
-| [NETFORGE](https://github.com/dev-fahim-code/NETFORGE) | Portable Windows network utility for DNS management, adapter tuning, TCP/MTU settings, diagnostics, and backup/restore. | C# · WPF · .NET 10 |
-| [E4GO Toolkit](https://github.com/dev-fahim-code/E4GO-Toolkit) | Windows maintenance and troubleshooting app with system repair, cleanup, network tools, security checks, and hardware information. | C# · WPF · .NET 8 |
-| [DNS Switcher Tool](https://github.com/dev-fahim-code/DNS_Switcher_Tool) | PowerShell utility for DNS switching, automatic backups, restore, and resolver benchmarking. | PowerShell |
-| [BetterCMD](https://github.com/dev-fahim-code/BetterCMD) | Menu-driven Windows command toolkit for system maintenance, networking, repair, and troubleshooting. | Batch · PowerShell |
-| [Shutdown Timer](https://github.com/dev-fahim-code/ShutDown_Timer) | Lightweight Windows power scheduler for timed shutdown and other power actions. | Batch |
+| [DNS Switcher Tool](https://github.com/dev-fahim-code/DNS_Switcher_Tool) | DNS switching, backup, restore, and resolver testing | PowerShell |
+| [BetterCMD](https://github.com/dev-fahim-code/BetterCMD) | Menu-driven Windows command-line utilities | Batch, PowerShell |
+| [Shutdown Timer](https://github.com/dev-fahim-code/ShutDown_Timer) | Scheduled Windows power actions | Batch |
+
+---
 
 ## Technologies
 
-<div align="center">
+**Development**  
+C# · .NET · WPF · PowerShell · Batch
 
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=sharp&logoColor=white" alt="C sharp" />
-<img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-<img src="https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=windows&logoColor=white" alt="WPF" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-<img src="https://img.shields.io/badge/Batch-30363D?style=flat-square&logo=windows-terminal&logoColor=white" alt="Batch" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+**Tools**  
+Git · GitHub · Visual Studio · Visual Studio Code
 
-</div>
-
-## Development Tools
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-<img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
-
-</div>
+**AI-assisted development**  
+ChatGPT · Claude
 
 ---
 
-<div align="center">
+## Interests
 
-*Building useful software, improving it through testing, and sharing the results.*
+Windows application development · Networking · System diagnostics · Automation · Software quality
 
-</div>
+---
+
+## Contact
+
+- **Email:** [abdullahfahim1000@gmail.com](mailto:abdullahfahim1000@gmail.com)
+- **Facebook:** [Knnfahim](https://www.facebook.com/Knnfahim)
+- **Discord:** `ll_fahim` · [Connect through Discord](https://discord.gg/bb2k3w5Q5A)
+
+---
+
+[GitHub profile](https://github.com/dev-fahim-code)
