@@ -1,83 +1,135 @@
+
+<div align="center">
+
 # Fahim
 
-**Student · Windows Software Developer**
+### Student · Windows Software Developer
 
-I develop Windows desktop applications and utilities for system management, networking, and troubleshooting. My work focuses on practical features, straightforward interfaces, and safe, maintainable implementations.
+Building practical Windows applications, system utilities, and automation tools.
 
-**Primary stack:** C# · .NET · WPF · PowerShell
+[![GitHub](https://img.shields.io/badge/GitHub-dev--fahim--code-181717?style=flat-square&logo=github)](https://github.com/dev-fahim-code)
+[![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/bb2k3w5Q5A)
+
+</div>
 
 ---
 
-## Selected Projects
+## About Me
 
-### [NETFORGE](https://github.com/dev-fahim-code/NETFORGE)
-**Network management and diagnostics for Windows**
+I'm a student interested in software development, Windows systems, and networking.
 
-A portable desktop utility for configuring and troubleshooting Windows network connections.
+I enjoy building lightweight desktop applications and practical utilities that solve everyday problems.
 
-- DNS provider management, custom DNS, and resolver benchmarking
-- Ethernet and Wi-Fi adapter configuration
-- TCP and MTU settings
-- Connectivity diagnostics and network testing
-- Configuration backup and restore
+- Developing Windows desktop applications with **C# and .NET**.
+- Working with **WPF, PowerShell, and Batch scripting**.
+- Interested in system administration, networking, and Windows internals.
+- Focused on clean interfaces, safe operations, and maintainable code.
+- Learning through building, testing, and improving real projects.
 
-**Built with:** C#, WPF, .NET 10
+## Featured Projects
 
-[Source code](https://github.com/dev-fahim-code/NETFORGE) · [Releases](https://github.com/dev-fahim-code/NETFORGE/releases)
+### 01 · NETFORGE
 
-### [E4GO Toolkit](https://github.com/dev-fahim-code/E4GO-Toolkit)
-**System maintenance and troubleshooting for Windows**
+**Windows Network Management & Optimization**
 
-A desktop toolkit that brings common Windows maintenance and diagnostic tasks into one interface.
+[![NETFORGE](https://img.shields.io/badge/Explore_NETFORGE-181717?style=for-the-badge&logo=github)](https://github.com/dev-fahim-code/NETFORGE)
+
+A lightweight Windows network utility that brings essential network management and diagnostics into one application.
+
+- DNS management and benchmarking
+- Network adapter tuning
+- TCP and MTU configuration
+- Network diagnostics and monitoring
+- Backup, restore, and undo functionality
+- Portable single-file executable
+
+`C#` `WPF` `.NET 10` `Windows`
+
+### 02 · E4GO Toolkit
+
+**Windows System Maintenance & Troubleshooting**
+
+[![E4GO](https://img.shields.io/badge/Explore_E4GO-0D7377?style=for-the-badge&logo=github)](https://github.com/dev-fahim-code/E4GO-Toolkit)
+
+An all-in-one Windows toolkit designed to simplify system maintenance, troubleshooting, and diagnostics.
 
 - System information and hardware monitoring
-- Windows repair and health checks
-- Network utilities and diagnostics
-- Storage management and cleanup
-- Security and Windows Defender checks
-- Process and service management
+- Windows repair and maintenance
+- Network management and diagnostics
+- Security checks and Defender tools
+- Cleanup and optimization
+- Controlled actions with confirmation and read-only mode
 
-**Built with:** C#, WPF, .NET 8
-
-[Source code](https://github.com/dev-fahim-code/E4GO-Toolkit) · [Releases](https://github.com/dev-fahim-code/E4GO-Toolkit/releases)
+`C#` `WPF` `.NET 8` `Windows`
 
 ---
 
 ## Other Projects
 
-| Project | Focus | Technologies |
+| Project | Description | Technology |
 |---|---|---|
-| [DNS Switcher Tool](https://github.com/dev-fahim-code/DNS_Switcher_Tool) | DNS switching, backup, restore, and resolver testing | PowerShell |
-| [BetterCMD](https://github.com/dev-fahim-code/BetterCMD) | Menu-driven Windows command-line utilities | Batch, PowerShell |
-| [Shutdown Timer](https://github.com/dev-fahim-code/ShutDown_Timer) | Scheduled Windows power actions | Batch |
+| [DNS Switcher](https://github.com/dev-fahim-code/DNS_Switcher_Tool) | DNS switching, backup and restore | PowerShell |
+| [BetterCMD](https://github.com/dev-fahim-code/BetterCMD) | Command-line system utility toolkit | Batch · PowerShell |
+| [Shutdown Timer](https://github.com/dev-fahim-code/ShutDown_Timer) | Windows power management utility | Batch |
+| [Windows Performance Tweaks](https://github.com/dev-fahim-code/windows-performance-tweaks) | Reversible Windows configuration scripts | Batch · PowerShell |
 
 ---
 
-## Technologies
+## Technical Skills
 
-**Development**  
-C# · .NET · WPF · PowerShell · Batch
+<div align="center">
 
-**Tools**  
-Git · GitHub · Visual Studio · Visual Studio Code
+### Languages & Frameworks
 
-**AI-assisted development**  
-ChatGPT · Claude
+<img src="https://skillicons.dev/icons?i=cs,dotnet,powershell,windows" />
 
----
+### Development Tools
 
-## Interests
+<img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" />
 
-Windows application development · Networking · System diagnostics · Automation · Software quality
+### AI Development Tools
 
----
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
 
-## Contact
-
-- **Email:** [abdullahfahim1000@gmail.com](mailto:abdullahfahim1000@gmail.com)
-- **Facebook:** [Knnfahim](https://www.facebook.com/Knnfahim)
-- **Discord:** `ll_fahim` · [Connect through Discord](https://discord.gg/bb2k3w5Q5A)
+</div>
 
 ---
 
-[GitHub profile](https://github.com/dev-fahim-code)
+## What I Focus On
+
+- **Windows Development** — Desktop applications and system utilities.
+- **Networking** — Network configuration, diagnostics, and optimization.
+- **Automation** — PowerShell and Batch scripting.
+- **Software Quality** — Testing, security, maintainability, and user experience.
+
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+<a href="mailto:abdullahfahim1000@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="https://www.facebook.com/Knnfahim">
+  <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
+<a href="https://discord.com/users/ll_fahim">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</a>
+
+**Email:** abdullahfahim1000@gmail.com
+
+**Facebook:** [Knnfahim](https://www.facebook.com/Knnfahim)
+
+**Discord:** `ll_fahim`
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Thanks for visiting my profile!</sub>
+</div>
